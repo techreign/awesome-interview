@@ -1,3 +1,10 @@
+> **Heading into FAANG interviews? See the questions others actually got.**
+> [LeakCode](https://leakcode.dev) aggregates 60,000+ reported interview questions from 2,000+ tech companies, sourced from [1Point3Acres](https://leakcode.dev/blog/1point3acres-explained), LeetCode Discuss, Blind, and Reddit. Completely free to search at [leakcode.dev](https://leakcode.dev).
+>
+> Jump to: [Google](https://leakcode.dev/company/google) · [Microsoft](https://leakcode.dev/company/microsoft) · [Stripe](https://leakcode.dev/company/stripe) · [OpenAI](https://leakcode.dev/company/openai) · [Shopify](https://leakcode.dev/company/shopify) · [Coinbase](https://leakcode.dev/company/coinbase)
+
+---
+
 <div align="center">
 
 # 🚀 Awesome FAANG Interview Resources
